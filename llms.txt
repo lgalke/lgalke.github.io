@@ -14,19 +14,20 @@ permalink: /
 
 <!-- markdownlint-disable MD041 -->
 
-I am an Associate Professor at the [Department of Mathematics and Computer Science](https://www.sdu.dk/en/om-sdu/institutter-centre/imada_matematik_og_datalogi) at the [University of Southern Denmark (SDU)](https://www.sdu.dk/en), where I lead the [AI Safety & Interpretability Lab](https://aisilab.github.io) and co-lead [OdenseNLP](https://odensenlp.github.io). I am also an affiliated member of the [Pioneer Centre for Artificial Intelligence (P1)](https://www.aicentre.dk), a member of the [Digital Democracy Centre](https://www.sdu.dk/en/forskning/forskningsenheder/samf/digitaldemocracycentre), and a member of the [International Association for Safe and Ethical AI](https://www.iaseai.org).
+I am an Associate Professor at the [Department of Mathematics and Computer Science](https://www.sdu.dk/en/om-sdu/institutter-centre/imada_matematik_og_datalogi) at the [University of Southern Denmark (SDU)](https://www.sdu.dk/en), where I lead the [AI Safety & Interpretability Lab](https://aisilab.github.io) and co-lead [OdenseNLP](https://odensenlp.github.io). I am also an affiliate of the [Pioneer Centre for Artificial Intelligence (P1)](https://www.aicentre.dk) and the [Digital Democracy Centre](https://www.sdu.dk/en/forskning/forskningsenheder/samf/digitaldemocracycentre) as well as a member of the [International Association for Safe and Ethical AI](https://www.iaseai.org).
 
-My research advances AI safety by understanding how and why AI models behave the way they do -- and by developing methods to keep that behavior legible and controllable. Specifically, my research areas comprise **interpretability**, **emergent communication**, and **multi-agent LLM systems**. One line of my work studies model internals to identify the functional roots of model behavior, using mechanistic interpretability and experimental paradigms from psycholinguistics ([calibration of activation oracles](https://arxiv.org/abs/2605.26045), [culture neurons](https://aclanthology.org/2025.findings-ijcnlp.45/)). In another line of work, I study the interaction *between* models -- how communication emerges in populations of agents, and why some communication protocols stay readable while others drift away from human language ([compositionality in language learning](https://doi.org/10.1038/s41467-024-55158-1), [emergent languages in LLM agent populations](https://arxiv.org/abs/2605.31170)). These strands converge on the key question of how to retain legibility in machine reasoning and communication, and at what cost ([auditability vs. accuracy](https://aclanthology.org/2026.findings-acl.1644/)).
+My research advances AI safety by developing methods to understand why AI models behave the way they do and to keep that behavior legible and controllable. Specifically, my research areas comprise **interpretability**, **emergent communication**, and **agentic/multi-agent safety**. One line of my work studies model internals to identify the functional roots of model behavior, using mechanistic interpretability and experimental paradigms from psycholinguistics ([calibration of activation oracles](https://arxiv.org/abs/2605.26045), [culture neurons](https://aclanthology.org/2025.findings-ijcnlp.45/)). In another line of work, I study the interaction *between* models -- how communication emerges in populations of agents, and why some communication protocols stay readable while others drift away from human language ([compositionality in language learning](https://doi.org/10.1038/s41467-024-55158-1), [emergent languages in LLM agent populations](https://arxiv.org/abs/2605.31170)). These strands converge on the key question of how to retain legibility in machine reasoning and communication, and at what cost ([auditability vs. accuracy](https://aclanthology.org/2026.findings-acl.1644/)).
 
 I am the principal investigator of the [MIST project](https://aisilab.github.io/mist/) on scalable mechanistic interpretability for safe and trustworthy LLM agents, funded by the Novo Nordisk Foundation, and I lead the alignment workstream in the [Danish Foundation Models project](https://www.foundationmodels.dk/), where we train open multilingual models that excel at Danish using only permissible data ([DFM Mimir v1](https://arxiv.org/abs/2608.13517)) -- contributing to European AI sovereignty.
 
 ## News
 
-- **August 2026:** Pivot programming languages in LLMs accepted at EMNLP 2026.
+- **September 2026:** [Comparative survey on text classification](https://arxiv.org/abs/2204.03954) has been accepted to TKDE.
+- **August 2026:** [Pivot programming languages in LLMs]() accepted at EMNLP 2026.
 - **August 2026:** Opening talk on mechanistic interpretability at the Danish AI Safety Conference 2026 [slides](https://canva.link/hawc836jc8njfw5).
 - **August 2026:** Model release: [Mimir V1](https://arxiv.org/abs/2608.13517).
-- **April 2026:** Prolog-as-a-tool accepted at ACL 2026 Findings. [arXiv preprint](https://arxiv.org/abs/2512.07407).
-- **February 2026:** Three papers accepted to LREC2026.
+- **April 2026:** [Prolog-as-a-tool](https://aclanthology.org/2026.findings-acl.1644/) accepted at ACL 2026 Findings. 
+- **February 2026:** Three papers accepted to LREC 2026.
 - **November 2025:** The [MIST project](/projects#mist) on mechanistic interpretability for safe and trustworthy LLM agents has been funded by the Novo Nordisk Foundation.
 - **November 2025:** FlexDeMo has been accepted to [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/).
 - **October 2025:** [Culture Neurons](https://aclanthology.org/2025.findings-ijcnlp.45/) have been accepted to [AACL-IJCNLP 2025](https://2025.aaclnet.org/) Findings.
@@ -64,30 +65,19 @@ Current position (since 2026): **Associate Professor**, University of Southern D
 
 ## Grants and Major Projects
 
-**MIST: Scalable Mechanistic Interpretability for Safe and Trustworthy LLM Agents** (2026–2031)
-Novo Nordisk Foundation, Principal Investigator,
-Funding for 2 PhD + 1 Postdoc position to develop interpretability methods for understanding and controlling LLM agents.
+**MIST: Scalable Mechanistic Interpretability for Safe and Trustworthy LLM Agents** (2026–2031,
+Novo Nordisk Foundation) Role: Principal investigator.
 
-**Danish Foundation Models** (2025–)
-Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University
-(role: Work package leader)
-
-## Major Compute Allocations
-
-**Sustainable Language Modeling through Quantization-Aware Continual Pre-training** (2025)
-EuroHPC JU AI and Data Intensive Applications, Principal Investigator,
-200,000 GPU hours
-
-**Danish Foundation Models** (2025–2029)
-Danish Government Initiative, Work Package Co-Lead (Evaluation), co-supervising 5 PhD students
+**Danish Foundation Models** (2025–2028)
+Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University. Role: Work package leader
 
 ## Selected publications
 
-- Mogens From, Jacob Nielsen, Lukas Galke, and Peter Schneider-Kamp (2026). DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes. *AAAI*.
-- Danial Namazifard and Lukas Galke (2025). Isolating Culture Neurons in Multilingual Large Language Models. To appear in: *AACL-IJCNLP Findings*.
+- Stine Lyngsø Beltoft, William Brach, Federico Torrielli, Jacob Nielsen, Annemette Brok Pirchert, Filippo Tonini, Peter Schneider-Kamp, and Lukas Galke Poech (2026). Emergent Languages in Agent Populations: From Token Efficiency to Oversight Evasion. *AIES*.
+- Niklas Mellgren, Peter Schneider-Kamp, Lukas Galke Poech (2026). Training Language Models to Use Prolog as a Tool. *ACL Findings*.
+- Danial Namazifard and Lukas Galke (2025). Isolating Culture Neurons in Multilingual Large Language Models. *AACL-IJCNLP Findings*.
 - Richard Šléher, William Brach, Tibor Sloboda, Kristián Košťál, and Lukas Galke (2025). Guarded Query Routing for Large Language Models. *ECAI*.
-- Jacob Nielsen, Peter Schneider-Kamp, and Lukas Galke (2025). Continual Quantization-Aware Pre-Training: When to transition from 16-bit to 1.58-bit pre-training for BitNet language models? *ACL Findings*.
-- Lukas Galke, Yoav Ram, and Limor Raviv (2024) Deep neural networks and humans both benefit from compositional language structure. Nature Communications 15:10816.
+- Lukas Galke, Yoav Ram, and Limor Raviv (2024) Deep neural networks and humans both benefit from compositional language structure. *Nature Communications* **15**:10816.
 
 ## Selected invited talks
 
@@ -98,16 +88,15 @@ Danish Government Initiative, Work Package Co-Lead (Evaluation), co-supervising 
 
 ## Teaching experience
 
-- AI509: **Natural Language Processing** -- Fall 2025, SDU (main lecturer)
-- AI508: **Computer Vision** -- Fall 2025, SDU (co-lecturer)
-- DSK809: **Deep Learning** -- Fall 2025, SDU (responsible)
-- AI506: **Advanced Machine Learning** -- Spring 2025, SDU (main lecturer)
-- DM873/DS809: **Deep Learning** -- Fall 2024, SDU (main lecturer)
+- Natural Language Processing (2025, 2026)
+- Computer Vision (co-teacher 2025, 2026)
+- Advanced Machine Learning (2025, 2026)
+- Deep Learning (main teacher 2024; responsible teacher 2025, 2026)
 
 ## Academic service
 
 - **Program Chair**: ICNLSP 2025
-- **Program Committee**: ACL, EMNLP, ICLR, ICML, AAAI, ECAI, ...
+- **Program Committee**: ACL, EMNLP, NeurIPS, ICLR, ICML, AAAI, ECAI, ...
 - **Journal Reviewer**: Nature Human Behavior, Nature Communications, IEEE Transactions on Neural Networks and Learning Systems, IEEE Transactions on Knowledge and Data Engineering, Neural Networks, Pattern Recognition, Journal of Artificial Intelligence Research (JAIR), ...
 
 
@@ -335,13 +324,14 @@ title: Publications
 
 ## 2026
 
-- Andor Diera, Lukas Galke Poech, Matthias Tichy (2026). Rethinking Pivot Programming Languages in Code Language Models. EMNLP.
+- Ansgar Scherp, Andor Diera, Fabian Karl, Bao Xin Lin, Bhakti Khera, Tim Meuser, Tushar Singhal, Lukas Galke Poech (2026) Are we really making much progress in text classification? A comparative review. Accepted for IEEE Transactions on Knowledge and Data Engineering. [preprint](https://arxiv.org/abs/2204.03954) 
+- Andor Diera, Lukas Galke Poech, Matthias Tichy (2026). Rethinking Pivot Programming Languages in Code Language Models. EMNLP. [preprint](https://arxiv.org/abs/2609.22988)
 - Stine Lyngsø Beltoft, William Brach, Federico Torrielli, Jacob Nielsen,
 Annemette Brok Pirchert, Filippo Tonini, Peter Schneider-Kamp, and Lukas Galke Poech (2026). Emergent Languages in Agent Populations: From Token Efficiency to Oversight Evasion. AAAI/ACM Conference on Artificial Intelligence, Ethics, and Society (AIES). [preprint](https://arxiv.org/abs/2605.31170) [code](https://github.com/aisilab/emergent-languages}) [data](https://huggingface.co/datasets/aisilab/MoltSpeech)
 - William Martin Stevenson, Anne Gerdes, Lukas Galke Poech, and Anton Danholt Lautrup (2026). Curating the Collapse: How Sample-Level Auditing Accelerates Model Collapse in Synthesis of Tabular Data. AAAI/ACM Conference on Artificial Intelligence, Ethics, and Society (AIES). [code](https://github.com/wmstevenson/CuratedCollapse)
 - Jacob Nielsen, Stine Lyngsø Beltoft, Peter Schneider-Kamp, and Lukas Galke Poech (2026). Daisy: A Benchmark for Danish Culture. First Workshop on Evaluating LLMs for Specialized Domains Workshop at KONVENS. [preprint](https://arxiv.org/abs/2601.19930) [code](https://github.com/schneiderkamplab/SDU-Daisy) [data](https://huggingface.co/datasets/schneiderkamplab/SDU-Daisy)
 - Florian Hauss, Tom Speier, Nerijus Bertalis, Paul Granse, Ferhat Gül, Leon Menkel, David Schüler, Lukas Galke Poech, & Ansgar Scherp (2026). On the Transferability Between Extreme Multi-Label and Hierarchical Text Classification. The ACM Symposium on Document Engineering (DocEng). [preprint](https://arxiv.org/abs/2411.13687) [code](https://github.com/FloHauss/XMC_HTC) [paper](https://doi.org/10.1145/3820755.3832808)
-- Andrea Blasi Nunez, Lukas Galke Poech, & Peter Schneider-Kamp (2026). Teaching Old Dogs New Tricks: Teacher Signal vs. Experience Replay in Continual Pre-training for Language Model Adaptation. International Conference on Artificial Neural Networks (ICANN).
+- Andrea Blasi Nunez, Lukas Galke Poech, Thiusius Rajeeth Savarimuthu, & Peter Schneider-Kamp (2026). Teaching Old Dogs New Tricks: Teacher Signal vs. Experience Replay in Continual Pre-training for Language Model Adaptation. International Conference on Artificial Neural Networks (ICANN).
 - Filippo Tonini, Federico Torrielli, Anton Danholt Lautrup, Peter Schneider-Kamp, Mustafa Mert Çelikok, & Lukas Galke Poech (2026). The Arbiter Agent: Continually Monitoring Multi-Agent Conversations to Detect Emergent Misalignment. AI Transparency Conference (AITC). [preprint](https://arxiv.org/abs/2606.10747) [code](https://github.com/aisilab/arbiter)
 - Lucas Bergholdt Hansen, Federico Torrielli, Filippo Tonini, Lukas Galke Poech (2026) The Energy Society: A Simulation Environment for Studying Agent Cooperation under Survival Pressure. AI Transparency Conference (AITC). [preprint](https://arxiv.org/abs/2607.14865)
 - Richard Šléher, William Brach, Kristián Košťál, & Lukas Galke Poech (2026). Influence of Prompt Engineering on Small Language Models for Guarded Query Routing. Scandinavian Conference on Artificial Intelligence (SCAI).
@@ -431,7 +421,8 @@ title: Talks
 
 ## Invited talks
 
-- [t46] **mechanistic interpretability**, 2026, August 22. Danish AI Safety Conrerence, Copenhagen, Denmark. [[slides]](https://canva.link/hawc836jc8njfw5)
+- [t47] **hierarchical reasoning models, deconstructed**, 2026, October 9, Danish Digitalization, Data Science and AI conference (D3A), Nyborg, Denmark. [slides](https://canva.link/383242ldf63ckic)
+- [t46] **mechanistic interpretability**, 2026, August 22. Danish AI Safety Conference, Copenhagen, Denmark. [[slides]](https://canva.link/hawc836jc8njfw5)
 - [t45] **Isolating Culture Neurons in Multilingual Large Language Models**, 2026, March 17. [HumanCLAIM](https://clap-lab.github.io/workshop.html) workshop, Göttingen, Germany.
 - [t44] **Cooperation, Culture, and Coordination in Neural Ecosystems**, 2026, Feb 11. Lamarr NLP Colloquium, Lamarr Institute for Artificial Intelligence and Machine Learning, Bonn, Germany (hybrid). [[slides]](/assets/slides/CCCNE-lgp-Feb11-2026.pdf) [[event]](https://events.lamarr-institute.org/event/372/)
 - [t43] **LLM-Assisted Paper Reading. Teaching with AI**, 2026, January 21. Science Education Hub, SDU, Odense, Denmark.
@@ -516,10 +507,6 @@ title: "About"
 </figure>
 
 
-## Bio
-
-Lukas Galke Poech is an Assistant Professor in the Department of Mathematics and Computer Science at the University of Southern Denmark. His research focuses on advancing AI safety through interpretability. He is the principal investigator of the MIST Project on Scalable Mechanistic Interpretability for Safe and Trustworthy Language Model Agents, supported by the Novo Nordisk Foundation. Lukas received his PhD in representation learning from Kiel University, Germany. He then joined the Max Planck Institute for Psycholinguistics as a postdoc, where he drew inspiration from research on how language works in the human brain to understand learning, behavior, and cognition in language models. His work has been published in venues including Neural Networks and Nature Communications.
-
 ## Profiles
 
 - ORCID: [0000-0001-6124-1092](https://orcid.org/0000-0001-6124-1092)
@@ -537,7 +524,7 @@ Lukas Galke Poech is an Assistant Professor in the Department of Mathematics and
 - I practice Yoga.
 - I like to go surfing and stand-up paddling.
 - I like reading.  Current book recommendations: *The Light Pirate* by Lily Brooks-Dalton, *Station 11* by Emily St. John Mandel.
-- I like to play chess. 
+- I like to play chess.
 - I like photography, sometimes with drones.
 - I make music. I play Saxophone since childhood, but only at Christmas these days. I am learning to play Ukulele (on hold).
 
