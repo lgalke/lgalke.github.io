@@ -8,10 +8,6 @@ title: "About"
 </figure>
 
 
-## Bio
-
-Lukas Galke Poech is an Assistant Professor in the Department of Mathematics and Computer Science at the University of Southern Denmark. His research focuses on advancing AI safety through interpretability. He is the principal investigator of the MIST Project on Scalable Mechanistic Interpretability for Safe and Trustworthy Language Model Agents, supported by the Novo Nordisk Foundation. Lukas received his PhD in representation learning from Kiel University, Germany. He then joined the Max Planck Institute for Psycholinguistics as a postdoc, where he drew inspiration from research on how language works in the human brain to understand learning, behavior, and cognition in language models. His work has been published in venues including Neural Networks and Nature Communications.
-
 ## Profiles
 
 - ORCID: [0000-0001-6124-1092](https://orcid.org/0000-0001-6124-1092)
@@ -29,7 +25,7 @@ Lukas Galke Poech is an Assistant Professor in the Department of Mathematics and
 - I practice Yoga.
 - I like to go surfing and stand-up paddling.
 - I like reading.  Current book recommendations: *The Light Pirate* by Lily Brooks-Dalton, *Station 11* by Emily St. John Mandel.
-- I like to play chess. 
+- I like to play chess.
 - I like photography, sometimes with drones.
 - I make music. I play Saxophone since childhood, but only at Christmas these days. I am learning to play Ukulele (on hold).
 
