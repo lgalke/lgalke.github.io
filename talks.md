@@ -4,6 +4,7 @@ title: Talks
 
 ## Invited talks
 
+- [t49] **AI Sovereignty and Monitorability**, 2026, December 9, Innovation vs. Regulation Conference, Odense, Denmark.
 - [t47] **hierarchical reasoning models, deconstructed**, 2026, October 9, Danish Digitalization, Data Science and AI conference (D3A), Nyborg, Denmark. [slides](https://canva.link/383242ldf63ckic)
 - [t46] **mechanistic interpretability**, 2026, August 22. Danish AI Safety Conference, Copenhagen, Denmark. [[slides]](https://canva.link/hawc836jc8njfw5)
 - [t45] **Isolating Culture Neurons in Multilingual Large Language Models**, 2026, March 17. [HumanCLAIM](https://clap-lab.github.io/workshop.html) workshop, Göttingen, Germany.
@@ -22,8 +23,9 @@ title: Talks
 - [t24] **What makes a language easy to deep learn?**, 2023, February 27. Language Evolution and Emergence meeting, Max Planck Institute for Psycholinguistics, Nijmegen, The Netherlands.
 - [t23] **Structure in Language Learning Systems**, 2022, October 20. TALEP Marseille, France.
 
-## Conference and workshop presentations
+## Conference presentations
 
+- [t48] DFM Mimir v1 [poster], 2026, October 9. Danish Digitalization, Data Science and AI conference (D3A), Nyborg, Denmark.
 - [t42] **LLM-Assisted Paper Reading**, 2025, November. Teaching and Learning Conference (TAL), SDU, Odense, Denmark.
 - [t41] **Not Everything That Counts Can Be Counted: A Case for Safe Qualitative AI**, 2025, September 19. FAIEMA Conference, Stavanger, Norway.
 - [t40] **Continual Quantization-Aware Pre-Training: When to transition from 16-bit to 1.58-bit pre-training for BitNet language models?** [poster], 2025, August. ACL 2025, Vienna, Austria.
