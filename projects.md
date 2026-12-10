@@ -6,8 +6,10 @@ title: Projects
 
 The MIST project, funded by the Novo Nordisk Foundation, addresses the critical challenge of understanding and controlling LLM-based AI Agents. We develop scalable, theory-driven methods for mechanistic interpretability to identify the underlying mechanisms responsible for tool use, reasoning, and multi-agent communication. By investigating the cross-model and cross-lingual universality of these mechanisms, we create interpretability-informed steering techniques and latent guardrails that enable safe deployment in high-stakes applications. The project ultimately aims to establish a comprehensive framework for issuing safety certificates to LLM agents through systematic evaluation in diverse multi-agent simulation environments.
 
-- [The Energy Society](https://arxiv.org/abs/2607.14865) (AITC 2026)
-- [The Arbiter Agent](https://arxiv.org/abs/2606.10747) (AITC 2026)
+- [Verbalizing Activation Differences with Natural Language Autoencoders](https://arxiv.org/abs/2610.30934) (IASEAI 2027)
+- [Routing-Consistency Check for Parameter Decomposition](https://arxiv.org/abs/2612.00458) (EACL 2027 Findings)
+- [The Energy Society](https://arxiv.org/abs/2607.14865) (AI Transparency Journal 2026)
+- [The Arbiter Agent](https://arxiv.org/abs/2606.10747) (AI Transparency Journal 2026)
 - [Emergent Languages in Populations of Language Model Agents](https://arxiv.org/abs/2605.31170) (AIES 2026)
 - [Teaching Language Models to use Prolog as a tool](https://arxiv.org/pdf/2512.07407) (ACL 2026 Findings)
 
