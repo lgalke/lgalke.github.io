@@ -29,7 +29,7 @@ I am an affiliate of the [Pioneer Centre for Artificial Intelligence (P1)](https
 - **September 2026:** Interview with [TV 2](https://nyheder.tv2.dk/tech/2026-09-25-presset-stiger-paa-openai-efter-anklager-om-fordaekt-spil) on recent AI hacking incidents (in Danish).
 - **September 2026:** Interview with *Science* on emergent AI languages: [Why AI agents invent their own language if you let them chat](https://www.science.org/content/article/why-ai-agents-invent-their-own-language-if-you-let-them-chat).
 - **August 2026:** [Pivot programming languages in LLMs](https://aclanthology.org/2026.emnlp-main.1395/) accepted at EMNLP 2026.
-- **August 2026:** Opening talk on mechanistic interpretability at the Danish AI Safety Conference 2026 [slides](https://canva.link/hawc836jc8njfw5).
+- **August 2026:** Opening talk on mechanistic interpretability at the Danish AI Safety Conference 2026 [[slides]](https://canva.link/hawc836jc8njfw5).
 - **August 2026:** Model release: [Mimir V1](https://arxiv.org/abs/2608.13517).
 - **April 2026:** [Prolog-as-a-tool](https://aclanthology.org/2026.findings-acl.1644/) accepted at ACL 2026 Findings. 
 - **February 2026:** Three papers accepted to LREC 2026.
