@@ -500,6 +500,8 @@ title: Teaching
 
 *SDU students can find the material on [itslearning](http://sdu.itslearning.com/)*
 
+- AI509: **Natural Language Processing** -- Fall 2026, SDU (main lecturer)
+- AI508: **Computer Vision** -- Fall 2026, SDU (co-teacher)
 - AI506: **Advanced Machine Learning** -- Spring 2026, SDU (main lecturer)
 - AI509: **Natural Language Processing** -- Fall 2025, SDU (main lecturer)
 - AI508: **Computer Vision** -- Fall 2025, SDU (co-teacher)
