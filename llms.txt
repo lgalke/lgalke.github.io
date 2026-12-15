@@ -23,6 +23,7 @@ I am an affiliate of the [Pioneer Centre for Artificial Intelligence (P1)](https
 ## News
 
 - **December 2026:** Three papers accepted to IASEAI'27: [Living AI constitutions](https://arxiv.org/abs/2611.13402), [Verbalizing activation differences](https://arxiv.org/abs/2610.30934), and *PII removal vs. LLM reconstruction attacks*.
+- **December 2026:** Invited talk on AI sovereignty and monitorability at the Innovation vs. Regulation conference on AI governance in Odense [[slides]](/assets/slides/ai-sovereignty-and-monitorability.pdf).
 - **November 2026:** [Routing-consistency check for parameter decomposition](https://arxiv.org/abs/2612.00458) accepted at EACL 2027 Findings.
 - **September 2026:** [Comparative survey on text classification](https://arxiv.org/abs/2204.03954) has been accepted to TKDE.
 - **September 2026:** Interview with [TV 2](https://nyheder.tv2.dk/tech/2026-09-25-presset-stiger-paa-openai-efter-anklager-om-fordaekt-spil) on recent AI hacking incidents (in Danish).
@@ -437,7 +438,7 @@ title: Talks
 
 ## Invited talks
 
-- [t49] **AI Sovereignty and Monitorability**, 2026, December 9, Innovation vs. Regulation Conference, Odense, Denmark.
+- [t49] **AI Sovereignty and Monitorability**, 2026, December 9, Innovation vs. Regulation Conference, Odense, Denmark. [[slides]](/assets/slides/ai-sovereignty-and-monitorability.pdf)
 - [t47] **hierarchical reasoning models, deconstructed**, 2026, October 9, Danish Digitalization, Data Science and AI conference (D3A), Nyborg, Denmark. [slides](https://canva.link/383242ldf63ckic)
 - [t46] **mechanistic interpretability**, 2026, August 22. Danish AI Safety Conference, Copenhagen, Denmark. [[slides]](https://canva.link/hawc836jc8njfw5)
 - [t45] **Isolating Culture Neurons in Multilingual Large Language Models**, 2026, March 17. [HumanCLAIM](https://clap-lab.github.io/workshop.html) workshop, Göttingen, Germany.

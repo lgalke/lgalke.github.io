@@ -4,7 +4,7 @@ title: Talks
 
 ## Invited talks
 
-- [t49] **AI Sovereignty and Monitorability**, 2026, December 9, Innovation vs. Regulation Conference, Odense, Denmark.
+- [t49] **AI Sovereignty and Monitorability**, 2026, December 9, Innovation vs. Regulation Conference, Odense, Denmark. [[slides]](/assets/slides/ai-sovereignty-and-monitorability.pdf)
 - [t47] **hierarchical reasoning models, deconstructed**, 2026, October 9, Danish Digitalization, Data Science and AI conference (D3A), Nyborg, Denmark. [slides](https://canva.link/383242ldf63ckic)
 - [t46] **mechanistic interpretability**, 2026, August 22. Danish AI Safety Conference, Copenhagen, Denmark. [[slides]](https://canva.link/hawc836jc8njfw5)
 - [t45] **Isolating Culture Neurons in Multilingual Large Language Models**, 2026, March 17. [HumanCLAIM](https://clap-lab.github.io/workshop.html) workshop, Göttingen, Germany.
