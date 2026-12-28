@@ -4,7 +4,8 @@ title: "About"
 
  <figure style="display: inline-block; margin: 0; max-width: 256px">
 <img src="assets/images/2024-08-LGalke-sw-sq-max-full-neutral.jpeg" alt="A photo of Lukas Galke" style="width: 256px; height: 256px; object-fit: cover;"/>
-<figcaption style="text-align: center; font-weight: 100;">Lukas Galke (Photo: <a href="https://www.instagram.com/paulgeorggalke/">paulgeorggalke</a>)</figcaption>
+<figcaption style="text-align: center; font-weight: 100;">Lukas Galke Poech(Photo: <a href="https://www.instagram.com/paulgeorggalke/">paulgeorggalke</a>)</figcaption>
+
 </figure>
 
 
@@ -27,7 +28,7 @@ title: "About"
 - I like reading.  Current book recommendations: *The Light Pirate* by Lily Brooks-Dalton, *Station 11* by Emily St. John Mandel.
 - I like to play chess.
 - I like photography, sometimes with drones.
-- I make music. I play Saxophone since childhood, but only at Christmas these days. I am learning to play Ukulele (on hold).
+- I play Saxophone since childhood and am learning to play Ukulele.
 
 ## Some photos
 
