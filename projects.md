@@ -8,17 +8,24 @@ The MIST project, funded by the Novo Nordisk Foundation, addresses the critical 
 
 - [Verbalizing Activation Differences with Natural Language Autoencoders](https://arxiv.org/abs/2610.30934) (IASEAI 2027)
 - [Routing-Consistency Check for Parameter Decomposition](https://arxiv.org/abs/2612.00458) (EACL 2027 Findings)
-- [The Energy Society](https://arxiv.org/abs/2607.14865) (AI Transparency Conference 2026)
-- [The Arbiter Agent](https://arxiv.org/abs/2606.10747) (AI Transparency Conference 2026)
+- [The Energy Society](https://arxiv.org/abs/2607.14865) (AI Transparency Conference 2026) [[code]](https://github.com/LucasBergholdt/EnergySociety)
+- [The Arbiter Agent](https://arxiv.org/abs/2606.10747) (AI Transparency Conference 2026) [[code]](https://github.com/aisilab/arbiter)
 - [Machine Ecology and Interpretability-Informed Control](https://aitj.org/index.php/journal/article/view/22) (AI Transparency Conference 2026)
-- [Emergent Languages in Populations of Language Model Agents](https://arxiv.org/abs/2605.31170) (AIES 2026)
-- [Teaching Language Models to use Prolog as a tool](https://arxiv.org/pdf/2512.07407) (ACL 2026 Findings)
+- [Emergent Languages in Populations of Language Model Agents](https://arxiv.org/abs/2605.31170) (AIES 2026) [[code]](https://github.com/aisilab/emergent-languages) [[data]](https://huggingface.co/datasets/aisilab/MoltSpeech)
+- [Teaching Language Models to use Prolog as a tool](https://arxiv.org/pdf/2512.07407) (ACL 2026 Findings) [[code]](https://github.com/aisilab/Prolog-as-a-Tool)
+- [Project page](https://aisilab.github.io/mist/)
 
 ## Danish Foundation Models (since 2024) {#danish-foundation-models}
 
 The aim of the Danish Foundation Models project is to develop and evaluate large multilingual and multimodal foundation models that excel at Danish -- trained only on permissible Danish data and providing access to the full models (open-weight) and their source code (open-source). The project is a collaborative effort between the University of Southern Denmark, Aarhus University, Copenhagen University, and the Alexandra Institute.
 
 - [Model release Mimir V1](https://arxiv.org/abs/2608.13517) (August 2026)
+- Mimir models on Hugging Face: [v1](https://huggingface.co/danish-foundation-models/DFM-Mimir), [v1.5](https://huggingface.co/danish-foundation-models/DFM-Mimir-v1.5)
+- [SDU news on the Mimir release](https://www.sdu.dk/en/om-sdu/institutter-centre/imada_matematik_og_datalogi/nyt_fra_imada/mimir)
+- [Living constitutions](https://arxiv.org/abs/2611.13402) (IASEAI 2027) [[code]](https://github.com/aisilab/living-ai-constitutions)
+- [Dynaword](https://aclanthology.org/2026.lrec-1.301/) (LREC 2026)
+- [DaLA: Danish linguistic acceptability evaluation](https://aclanthology.org/2026.lrec-1.338/) (LREC 2026)
+- [Daisy: a benchmark for Danish culture](https://arxiv.org/abs/2601.19930) (KONVENS 2026 workshop)
 - [Project website](https://foundationmodels.dk)
 
 ## Interpretability of Language Models (since 2023) {#interpretability}
@@ -30,6 +37,8 @@ investigate the interpretability of language models through structural probing,
 behavioral probing, and mechanistic interpretability -- and by bringing theories
 and experimental paradigms from psycholinguistics into machine learning.
 
+- Paper: [Isolating Culture Neurons in Multilingual Large Language Models](https://aclanthology.org/2025.findings-ijcnlp.45/). *AACL-IJCNLP 2025 Findings*. [[code]](https://github.com/namazifard/Culture_Neurons)
+- Paper: [Tokenization and Morphology in Multilingual Language Models: A Comparative Analysis of mT5 and ByT5](https://aclanthology.org/2025.icnlsp-1.24/). *ICNLSP 2025*.
 - Paper: [**Deep neural networks and humans both benefit from compositional language structure**](https://rdcu.be/d5f2e). *Nature Communications* 15:10816. 
 - Paper: [Learning and communication pressures in neural networks: Lessons from emergent communication](https://doi.org/10.34842/3vr5-5r49). *Language Development Research* 5(1).  
 - Paper: [Morphology Matters: Probing the Cross-linguistic Morphological Generalization Abilities of Large Language Models through a Wug Test](https://aclanthology.org/2024.cmcl-1.15/) published in the [CMCL workshop](https://cmclorg.github.io) at the [ACL 2024 conference](https://2024.aclweb.org).
@@ -64,17 +73,19 @@ with today's best practices.
 Even in the era of language models, the results on text classification are sometimes counter-intuitive.
 As such, fine-tuned small models typically outperform large language models.
 
-- [Simplifying hierarchical text classifciation](https://ebooks.iospress.nl/doi/10.3233/FAIA240661)
-- [preprint of a comparative survey paper](https://arxiv.org/abs/2204.03954)
+- [Simplifying hierarchical text classifciation](https://ebooks.iospress.nl/doi/10.3233/FAIA240661) [[code]](https://github.com/yousef-younes/RADAr)
+- [comparative survey paper](https://doi.org/10.1109/TKDE.2026.3735248) (IEEE TKDE 2026) [[preprint]](https://arxiv.org/abs/2204.03954)
 - [ACL 2022 paper](https://doi.org/10.18653/v1/2022.acl-long.279)
 - [code for multi-label classification](https://github.com/drndr/multilabel-text-clf)
 - [code for single-label classification](https://github.com/lgalke/text-clf-baselines)
 - [extra code for single-label classification with different methods](https://github.com/FKarl/text-classification)
+- [DocEng 2026 paper on extreme multi-label vs. hierarchical text classification](https://doi.org/10.1145/3820755.3832808) [[code]](https://github.com/FloHauss/XMC_HTC)
 
 ## Lifelong Graph Representation Learning (2019--2024) {#lifelong-graph-learning}
 
 Graph neural networks have quickly risen to be the standard technique for machine learning on graph-structured data.  Yet graph neural networks are usually only applied to static snapshots of graphs, while real-world graphs (social media, publication networks) are continually evolving.  Evolving graphs come with challenges that are rarely reflected in the graph representation learning literature, such as dealing with new classes in node classification.  We pursue a lifelong learning approach for graph neural networks on evolving graphs and investigate incremental training, out-of-distribution detection, and issues caused by an imbalanced class distribution.
 
+- [ECAI 2025 conference paper on graph rewiring (Gumbel-MPNN)](https://arxiv.org/abs/2508.17531)
 - [CoLLAs 2024 conference paper on zero-shot learning in graphs](https://lifelong-ml.cc/Conferences/2024/acceptedpapersandvideos/conf-2024-38) or on [arXiv](https://arxiv.org/abs/2406.09926)
 - [Code for CoLLAs 2024 paper](https://github.com/Bobowner/POWN)
 - [IJCNN 2023 conference paper on new class detection in graphs](https://doi.org/10.1109/IJCNN54540.2023.10191071)
