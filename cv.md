@@ -33,8 +33,8 @@ Current position (since 2026): **Associate Professor**, University of Southern D
 **MIST: Scalable Mechanistic Interpretability for Safe and Trustworthy LLM Agents** (2026–2031,
 Novo Nordisk Foundation) Role: Principal investigator.
 
-**Danish Foundation Models** (2025–2028)
-Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University. Role: Work package leader
+**Danish Foundation Models** (2024–2027)
+Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University. Role: Alignment work stream lead
 
 ## Selected publications
 

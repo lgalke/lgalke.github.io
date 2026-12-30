@@ -22,6 +22,7 @@ I am an affiliate of the [Pioneer Centre for Artificial Intelligence (P1)](https
 
 ## News
 
+- **December 2026:** The [DRIFT workshop](https://drift-workshop.github.io) on language models in nonstationary environments, which I co-organize, has been accepted for NoDaLiDa 2027.
 - **December 2026:** Three papers accepted to IASEAI'27: [Living AI constitutions](https://arxiv.org/abs/2611.13402), [Verbalizing activation differences](https://arxiv.org/abs/2610.30934), and *PII removal vs. LLM reconstruction attacks*.
 - **December 2026:** Invited talk on AI sovereignty and monitorability at *Innovation vs. Regulation? The Future of Europe's Approach to AI Governance* in Odense [[slides]](/assets/slides/ai-sovereignty-and-monitorability.pdf).
 - **November 2026:** [Routing-consistency check for parameter decomposition](https://arxiv.org/abs/2612.00458) accepted at EACL 2027 Findings.
@@ -73,8 +74,8 @@ Current position (since 2026): **Associate Professor**, University of Southern D
 **MIST: Scalable Mechanistic Interpretability for Safe and Trustworthy LLM Agents** (2026–2031,
 Novo Nordisk Foundation) Role: Principal investigator.
 
-**Danish Foundation Models** (2025–2028)
-Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University. Role: Work package leader
+**Danish Foundation Models** (2024–2027)
+Consortium: University of Southern Denmark, Aarhus University, Alexandra Institute, Copenhagen University. Role: Alignment work stream lead
 
 ## Selected publications
 
