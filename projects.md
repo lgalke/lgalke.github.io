@@ -79,7 +79,7 @@ Graph neural networks have quickly risen to be the standard technique for machin
 - [Code for CoLLAs 2024 paper](https://github.com/Bobowner/POWN)
 - [IJCNN 2023 conference paper on new class detection in graphs](https://doi.org/10.1109/IJCNN54540.2023.10191071)
 - [*Neural Networks* journal paper, 2023](https://pure.mpg.de/rest/items/item_3368482_4/component/file_3510107/content)
-- [IJCNN 2021 conference paper](https://doi.org/10.1145/3197026.3197050)
+- [IJCNN 2021 conference paper](https://doi.org/10.1109/IJCNN52387.2021.9533412)
 - [ICLR 2019 workshop paper](https://rlgm.github.io/papers/21.pdf)
 - [Code for 2023 *Neural Networks* paper](https://github.com/lgalke/lifelong-learning)
 - [Code for IJCNN 2023 paper](https://github.com/Bobowner/Open-World-LGL)
