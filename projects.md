@@ -15,7 +15,7 @@ The MIST project, funded by the Novo Nordisk Foundation, addresses the critical 
 - [Teaching Language Models to use Prolog as a tool](https://arxiv.org/pdf/2512.07407) (ACL 2026 Findings) [[code]](https://github.com/aisilab/Prolog-as-a-Tool)
 - [Project page](https://aisilab.github.io/mist/)
 
-## Danish Foundation Models (since 2024) {#danish-foundation-models}
+## Danish Foundation Models (since 2025) {#danish-foundation-models}
 
 The aim of the Danish Foundation Models project is to develop and evaluate large multilingual and multimodal foundation models that excel at Danish -- trained only on permissible Danish data and providing access to the full models (open-weight) and their source code (open-source). The project is a collaborative effort between the University of Southern Denmark, Aarhus University, Copenhagen University, and the Alexandra Institute.
 
@@ -28,7 +28,7 @@ The aim of the Danish Foundation Models project is to develop and evaluate large
 - [Daisy: a benchmark for Danish culture](https://arxiv.org/abs/2601.19930) (KONVENS 2026 workshop)
 - [Project website](https://foundationmodels.dk)
 
-## Efficient Language Models (since 2025) {#efficient-lms}
+## Efficient Language Models (since 2024) {#efficient-lms}
 
 Large language models need a lot of memory and energy, both for training and for use. In this project, we study how to train language models with ternary weights, at about 1.58 bits per weight instead of the usual 16. We found that this works across several model architectures, and that starting in 16-bit precision and then switching to 1.58 bits gives better models than using 1.58 bits from the start. A EuroHPC grant of 200,000 GPU hours supported this work.
 
