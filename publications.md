@@ -2,6 +2,8 @@
 title: Publications
 ---
 
+For recent preprints, see my [Google Scholar profile](https://scholar.google.com/citations?user=AHGGdYQAAAAJ).
+
 # 2027
 
 - Andrea Blasi Núñez, Gianluca Barmina, Federico Torrielli, Thiusius Rajeeth Savarimuthu, Peter Schneider-Kamp, Lukas Galke Poech (2027). Verbalizing Activation Differences with Natural Language Autoencoders. IASEAI. [preprint](https://arxiv.org/abs/2610.30934)
