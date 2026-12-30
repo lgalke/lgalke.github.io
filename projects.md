@@ -15,7 +15,7 @@ The MIST project, funded by the Novo Nordisk Foundation, addresses the critical 
 - [Teaching Language Models to use Prolog as a tool](https://arxiv.org/pdf/2512.07407) (ACL 2026 Findings) [[code]](https://github.com/aisilab/Prolog-as-a-Tool)
 - [Project page](https://aisilab.github.io/mist/)
 
-## Danish Foundation Models (since 2025) {#danish-foundation-models}
+## Danish Foundation Models (since 2024) {#danish-foundation-models}
 
 The aim of the Danish Foundation Models project is to develop and evaluate large multilingual and multimodal foundation models that excel at Danish -- trained only on permissible Danish data and providing access to the full models (open-weight) and their source code (open-source). The project is a collaborative effort between the University of Southern Denmark, Aarhus University, Copenhagen University, and the Alexandra Institute.
 
