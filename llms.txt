@@ -136,6 +136,14 @@ The aim of the Danish Foundation Models project is to develop and evaluate large
 - [Daisy: a benchmark for Danish culture](https://arxiv.org/abs/2601.19930) (KONVENS 2026 workshop)
 - [Project website](https://foundationmodels.dk)
 
+## Efficient Language Models (since 2025) {#efficient-lms}
+
+Large language models need a lot of memory and energy, both for training and for use. In this project, we study how to train language models with ternary weights, at about 1.58 bits per weight instead of the usual 16. We found that this works across several model architectures, and that starting in 16-bit precision and then switching to 1.58 bits gives better models than using 1.58 bits from the start. A EuroHPC grant of 200,000 GPU hours supported this work.
+
+- [When are 1.58 bits enough?](https://arxiv.org/abs/2411.05882) (ICAART 2025)
+- [Continual Quantization-Aware Pre-Training](https://aclanthology.org/2025.findings-acl.694/) (ACL 2025 Findings)
+- [DeToNATION: network-aware distributed training](https://arxiv.org/abs/2502.06728) (AAAI 2026) [[code]](https://github.com/schneiderkamplab/DeToNATION)
+
 ## Interpretability of Language Models (since 2023) {#interpretability}
 
 Large language models have shown incredible results and experienced a rapid
@@ -181,7 +189,7 @@ with today's best practices.
 Even in the era of language models, the results on text classification are sometimes counter-intuitive.
 As such, fine-tuned small models typically outperform large language models.
 
-- [Simplifying hierarchical text classifciation](https://ebooks.iospress.nl/doi/10.3233/FAIA240661) [[code]](https://github.com/yousef-younes/RADAr)
+- [Simplifying hierarchical text classification](https://ebooks.iospress.nl/doi/10.3233/FAIA240661) [[code]](https://github.com/yousef-younes/RADAr)
 - [comparative survey paper](https://doi.org/10.1109/TKDE.2026.3735248) (IEEE TKDE 2026) [[preprint]](https://arxiv.org/abs/2204.03954)
 - [ACL 2022 paper](https://doi.org/10.18653/v1/2022.acl-long.279)
 - [code for multi-label classification](https://github.com/drndr/multilabel-text-clf)
