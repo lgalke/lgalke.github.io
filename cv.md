@@ -38,7 +38,7 @@ Consortium: University of Southern Denmark, Aarhus University, Alexandra Institu
 
 ## Selected publications
 
-- Stine Lyngsø Beltoft, William Brach, Federico Torrielli, Jacob Nielsen, Annemette Brok Pirchert, Filippo Tonini, Peter Schneider-Kamp, and Lukas Galke Poech (2026). Emergent Languages in Agent Populations: From Token Efficiency to Oversight Evasion. *AIES*.
+- Stine Lyngsø Beltoft, William Brach, Federico Torrielli, Jacob Nielsen, Annemette Brok Pirchert, Filippo Tonini, Peter Schneider-Kamp, and Lukas Galke Poech (2026). Emergent Languages in Populations of Language Model Agents: From Token Efficiency to Oversight Evasion. *AIES*.
 - Niklas Mellgren, Peter Schneider-Kamp, Lukas Galke Poech (2026). Training Language Models to Use Prolog as a Tool. *ACL Findings*.
 - Danial Namazifard and Lukas Galke (2025). Isolating Culture Neurons in Multilingual Large Language Models. *AACL-IJCNLP Findings*.
 - Richard Šléher, William Brach, Tibor Sloboda, Kristián Košťál, and Lukas Galke (2025). Guarded Query Routing for Large Language Models. *ECAI*.
